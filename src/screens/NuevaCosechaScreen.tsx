@@ -6,7 +6,7 @@ import { useNewHarvest } from '../hooks/useNewHarvest'
 import { formatCOP } from '../services/format'
 import './NuevaCosechaScreen.css'
 
-const STEPS = ['¿Qué cosechaste hoy?', '¿Cuánto tenés y a qué precio?', 'Confirmar publicación']
+const STEPS = ['¿Qué cosechaste hoy?', '¿Cuánto tienes y a qué precio?', 'Confirmar publicación']
 const OTHER = 'Otra'
 
 export function NuevaCosechaScreen() {

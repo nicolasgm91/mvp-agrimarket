@@ -1,6 +1,7 @@
 import { useNavigate } from 'react-router-dom'
 import { StatCard } from '../components/StatCard'
 import { Button } from '../components/Button'
+import { useAuth } from '../hooks/useAuth'
 import { useHarvests } from '../hooks/useHarvests'
 import { useOrders } from '../hooks/useOrders'
 import { formatCOP } from '../services/format'
@@ -8,8 +9,10 @@ import './PanelScreen.css'
 
 export function PanelScreen() {
   const navigate = useNavigate()
+  const { user } = useAuth()
   const { harvests } = useHarvests()
   const { orders } = useOrders()
+  const firstName = (user?.name ?? 'Productor').split(' ')[0]
 
   const revenue = orders.reduce((sum, order) => sum + order.breakdown.total, 0)
   const availablePounds = harvests
@@ -21,10 +24,10 @@ export function PanelScreen() {
     <div className="panel">
       <header className="panel__header">
         <div>
-          <h1 className="panel__title">Hola, José</h1>
+          <h1 className="panel__title">Hola, {firstName}</h1>
           <p className="panel__subtitle">
             {orders.length > 0
-              ? `Tenés ${orders.length} ${orders.length === 1 ? 'pedido nuevo' : 'pedidos nuevos'} por confirmar`
+              ? `Tienes ${orders.length} ${orders.length === 1 ? 'pedido nuevo' : 'pedidos nuevos'} por confirmar`
               : 'Todavía no hay pedidos nuevos'}
           </p>
         </div>

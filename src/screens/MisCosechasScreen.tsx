@@ -109,7 +109,7 @@ export function MisCosechasScreen() {
           </article>
         ))}
         {visible.length === 0 ? (
-          <p className="harvests__empty">No tenés cosechas que coincidan con el filtro.</p>
+          <p className="harvests__empty">No tienes cosechas que coincidan con el filtro.</p>
         ) : null}
       </section>
     </div>
