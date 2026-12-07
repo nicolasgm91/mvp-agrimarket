@@ -1,0 +1,51 @@
+.btn {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-strong);
+  line-height: var(--lh-body-strong);
+  font-weight: 600;
+  height: 56px;
+  padding: 0 var(--space-6);
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.btn:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.btn--full {
+  width: 100%;
+}
+
+.btn--primary {
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.btn--secondary {
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: inset 0 0 0 1px var(--color-border);
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--color-primary);
+}
+
+.btn--danger {
+  background: var(--color-error);
+  color: var(--color-surface);
+}
+
+.btn--accent {
+  background: var(--color-harvest);
+  color: var(--color-surface);
+}
