@@ -1,0 +1,202 @@
+.new-harvest {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  max-width: 560px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4) var(--space-12);
+}
+
+.new-harvest__topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.new-harvest__cancel {
+  background: transparent;
+  border: none;
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  color: var(--color-text-muted);
+  cursor: pointer;
+}
+
+.new-harvest__step-label {
+  font-size: var(--text-label);
+  line-height: var(--lh-label);
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.new-harvest__progress {
+  height: var(--space-2);
+  background: var(--color-border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.new-harvest__progress-fill {
+  height: 100%;
+  background: var(--color-primary);
+  border-radius: var(--radius-full);
+  transition: width 0.2s ease;
+}
+
+.new-harvest__step {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.new-harvest__title {
+  margin: 0;
+  font-size: var(--text-h2);
+  line-height: var(--lh-h2);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.new-harvest__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+}
+
+.new-harvest__choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 120px;
+  background: var(--color-surface);
+  border: none;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  font-family: var(--font-sans);
+  cursor: pointer;
+}
+
+.new-harvest__choice:hover {
+  box-shadow: var(--shadow-raised);
+}
+
+.new-harvest__choice-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  background: var(--color-primary-soft);
+  border-radius: var(--radius-full);
+  color: var(--color-primary-dark);
+  font-size: var(--text-h2);
+  font-weight: 700;
+}
+
+.new-harvest__choice-name {
+  font-size: var(--text-body-strong);
+  line-height: var(--lh-body-strong);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.new-harvest__other {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.new-harvest__preview {
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-primary-faint);
+  border-radius: var(--radius-md);
+  font-size: var(--text-body-strong);
+  line-height: var(--lh-body-strong);
+  font-weight: 600;
+  color: var(--color-primary-dark);
+  text-align: center;
+}
+
+.new-harvest__actions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.new-harvest__actions > :first-child {
+  flex: 1;
+}
+
+.new-harvest__summary {
+  padding: var(--space-4) var(--space-6);
+  background: var(--color-primary-faint);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+.new-harvest__summary-name {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-h3);
+  line-height: var(--lh-h3);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.new-harvest__summary-detail {
+  margin: 0;
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  color: var(--color-text-muted);
+}
+
+.new-harvest__photo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 96px;
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-muted);
+  font-size: var(--text-body);
+}
+
+.new-harvest__location {
+  margin: 0;
+  font-size: var(--text-body);
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.new-harvest__success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-12);
+  text-align: center;
+}
+
+.new-harvest__check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  background: var(--color-primary-soft);
+  border-radius: var(--radius-full);
+  color: var(--color-primary);
+  font-size: var(--text-h1);
+  font-weight: 700;
+}
+
+.new-harvest__link {
+  background: transparent;
+  border: none;
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  color: var(--color-primary);
+  font-weight: 600;
+  cursor: pointer;
+}
