@@ -1,0 +1,204 @@
+.cart {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding: var(--space-6) var(--space-8) var(--space-12);
+}
+
+.cart__title {
+  margin: 0;
+  font-size: var(--text-h2);
+  line-height: var(--lh-h2);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.cart__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-8);
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.cart__empty p {
+  margin: 0;
+  font-size: var(--text-body);
+  color: var(--color-text-muted);
+}
+
+.cart__layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.cart__items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.cart__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-6);
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.cart__item-media {
+  width: 48px;
+  height: 48px;
+  background: var(--color-primary-soft);
+  border-radius: var(--radius-md);
+}
+
+.cart__item-info {
+  flex: 1;
+}
+
+.cart__item-name {
+  margin: 0;
+  font-size: var(--text-body-strong);
+  line-height: var(--lh-body-strong);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.cart__item-farm {
+  margin: 0;
+  font-size: var(--text-caption);
+  line-height: var(--lh-caption);
+  color: var(--color-text-muted);
+}
+
+.cart__item-price {
+  margin: 0;
+  font-size: var(--text-caption);
+  line-height: var(--lh-caption);
+  color: var(--color-text-muted);
+}
+
+.cart__item-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-2);
+}
+
+.cart__item-total {
+  margin: 0;
+  font-size: var(--text-h3);
+  line-height: var(--lh-h3);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.cart__item-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.cart__item-controls button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--color-primary-soft);
+  color: var(--color-primary-dark);
+  font-size: var(--text-body);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cart__item-remove {
+  width: auto !important;
+  background: transparent !important;
+  color: var(--color-text-muted) !important;
+  font-size: var(--text-caption) !important;
+  text-decoration: underline;
+}
+
+.cart__summary {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.cart__summary-title {
+  margin: 0;
+  font-size: var(--text-h3);
+  line-height: var(--lh-h3);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.cart__breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+.cart__breakdown > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.cart__breakdown dt {
+  font-size: var(--text-body);
+  color: var(--color-text-muted);
+}
+
+.cart__breakdown dd {
+  margin: 0;
+  font-size: var(--text-body-strong);
+  line-height: var(--lh-body-strong);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.cart__total {
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-2);
+}
+
+.cart__total dd {
+  font-size: var(--text-h3);
+  color: var(--color-primary);
+}
+
+.cart__delivery {
+  padding: var(--space-1) var(--space-3);
+  background: var(--color-primary-soft);
+  border-radius: var(--radius-full);
+  font-size: var(--text-caption);
+  line-height: var(--lh-caption);
+  color: var(--color-primary-dark);
+}
+
+.cart__note {
+  margin: 0;
+  font-size: var(--text-caption);
+  line-height: var(--lh-caption);
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 1024px) {
+  .cart__layout {
+    grid-template-columns: 1fr;
+  }
+}

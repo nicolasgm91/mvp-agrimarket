@@ -1,0 +1,127 @@
+.receipt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100%;
+  padding: var(--space-8);
+}
+
+.receipt__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  width: 640px;
+  max-width: 100%;
+  padding: var(--space-12) var(--space-8);
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-raised);
+  text-align: center;
+}
+
+.receipt__check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  background: var(--color-primary-soft);
+  border-radius: var(--radius-full);
+  color: var(--color-primary);
+  font-size: var(--text-h1);
+  font-weight: 700;
+}
+
+.receipt__title {
+  margin: 0;
+  font-size: var(--text-h1);
+  line-height: var(--lh-h1);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.receipt__subtitle {
+  margin: 0;
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  color: var(--color-text-muted);
+}
+
+.receipt__number {
+  margin: 0;
+  padding: var(--space-2) var(--space-6);
+  background: var(--color-primary-faint);
+  border-radius: var(--radius-md);
+  font-size: var(--text-h3);
+  line-height: var(--lh-h3);
+  font-weight: 600;
+  color: var(--color-primary-dark);
+}
+
+.receipt__breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 100%;
+  margin: var(--space-4) 0 0;
+  text-align: left;
+}
+
+.receipt__breakdown > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.receipt__breakdown dt {
+  font-size: var(--text-body);
+  color: var(--color-text-muted);
+}
+
+.receipt__breakdown dd {
+  margin: 0;
+  font-size: var(--text-body-strong);
+  line-height: var(--lh-body-strong);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.receipt__total {
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-2);
+}
+
+.receipt__total dd {
+  font-size: var(--text-h3);
+  color: var(--color-primary);
+}
+
+.receipt__actions {
+  display: flex;
+  gap: var(--space-3);
+  width: 100%;
+  margin-top: var(--space-4);
+}
+
+.receipt__actions > :first-child {
+  flex: 1;
+}
+
+.receipt__actions a {
+  text-decoration: none;
+}
+
+.receipt--missing {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  align-items: center;
+  font-size: var(--text-body);
+  color: var(--color-text-muted);
+}
+
+.receipt--missing a {
+  color: var(--color-primary);
+  font-weight: 600;
+}
