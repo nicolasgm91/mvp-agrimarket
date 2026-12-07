@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import type { Role, User } from '../types/user.contract'
+import { emailSchema } from '../types/user.contract'
 
 export interface LoginFormFieldErrors {
   email?: string
@@ -41,6 +42,9 @@ export function useLoginForm() {
     const currentPassword = passwordRef.current
     const next: LoginFormFieldErrors = {}
     if (!currentEmail.trim()) next.email = 'El correo es obligatorio'
+    else if (!emailSchema.safeParse(currentEmail.trim()).success) {
+      next.email = 'Ingresa un correo válido'
+    }
     if (currentPassword.trim().length < 8) {
       next.password = 'La contraseña debe tener al menos 8 caracteres'
     }

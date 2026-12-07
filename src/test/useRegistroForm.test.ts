@@ -2,6 +2,20 @@ import { renderHook, act } from '@testing-library/react'
 import { useRegistroForm, type RegistroSubmitResult } from '../hooks/useRegistroForm'
 
 describe('useRegistroForm', () => {
+  it('rechaza un correo con formato invalido en el registro', () => {
+    const { result } = renderHook(() => useRegistroForm())
+    let outcome: RegistroSubmitResult | undefined
+    act(() => {
+      result.current.setName('Camilo Rojas')
+      result.current.setEmail('camilo@correo')
+      result.current.setPassword('prueba12345')
+    })
+    act(() => {
+      outcome = result.current.submit()
+    })
+    expect(outcome?.ok).toBe(false)
+    expect(result.current.errors.email).toBe('Ingresa un correo válido')
+  })
   it('defaults to the producer role and rejects an empty submit', () => {
     const { result } = renderHook(() => useRegistroForm())
     expect(result.current.role).toBe('productor')

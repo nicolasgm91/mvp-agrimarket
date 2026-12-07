@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import type { Role, User } from '../types/user.contract'
+import { emailSchema } from '../types/user.contract'
 
 export interface RegistroFormFieldErrors {
   name?: string
@@ -55,6 +56,9 @@ export function useRegistroForm() {
     const next: RegistroFormFieldErrors = {}
     if (!nameRef.current.trim()) next.name = 'El nombre es obligatorio'
     if (!emailRef.current.trim()) next.email = 'El correo es obligatorio'
+    else if (!emailSchema.safeParse(emailRef.current.trim()).success) {
+      next.email = 'Ingresa un correo válido'
+    }
     if (passwordRef.current.length < 8) next.password = 'Mínimo 8 caracteres'
     setErrors(next)
     if (Object.keys(next).length > 0) return { ok: false }

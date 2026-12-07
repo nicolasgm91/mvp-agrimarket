@@ -9,5 +9,7 @@ export const userSchema = z.object({
   role: roleSchema,
 })
 
+export const emailSchema = userSchema.shape.email
+
 export type Role = z.infer<typeof roleSchema>
 export type User = z.infer<typeof userSchema>

@@ -2,6 +2,20 @@ import { renderHook, act } from '@testing-library/react'
 import { useLoginForm, type LoginSubmitResult } from '../hooks/useLoginForm'
 
 describe('useLoginForm', () => {
+  it('rechaza un correo con formato invalido aunque no este vacio', () => {
+    const { result } = renderHook(() => useLoginForm())
+    let outcome: LoginSubmitResult | undefined
+    act(() => {
+      result.current.setEmail('prueba@restaurante')
+      result.current.setPassword('secreto123')
+    })
+    act(() => {
+      outcome = result.current.submit()
+    })
+    expect(outcome).toEqual({ ok: false })
+    expect(result.current.errors.email).toBe('Ingresa un correo válido')
+  })
+
   it('rejects an empty submit with both field errors', () => {
     const { result } = renderHook(() => useLoginForm())
     let outcome: LoginSubmitResult | undefined
