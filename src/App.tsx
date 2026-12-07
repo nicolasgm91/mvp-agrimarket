@@ -19,6 +19,14 @@ function ProtectedLayout() {
   return <AppShell user={user} />
 }
 
+/** Sends "/" and unknown paths to the screen of the active role, or to the
+ * login when there is no session. */
+function RoleHome() {
+  const { user } = useAuth()
+  if (!user) return <Navigate to="/login" replace />
+  return <Navigate to={user.role === 'productor' ? '/panel' : '/catalogo'} replace />
+}
+
 export default function App() {
   return (
     <Routes>
@@ -36,7 +44,8 @@ export default function App() {
         <Route path="/cosechas" element={<MisCosechasScreen />} />
         <Route path="/nueva-cosecha" element={<NuevaCosechaScreen />} />
       </Route>
-      <Route path="*" element={<Navigate to="/login" replace />} />
+      <Route path="/" element={<RoleHome />} />
+      <Route path="*" element={<RoleHome />} />
     </Routes>
   )
 }

@@ -62,7 +62,12 @@ export function HarvestsProvider({ children }: { children: ReactNode }) {
   const changeStatus = (id: string, status: HarvestStatus) => {
     const next = setHarvestStatus(harvestsRef.current, id, status)
     commit(next)
-    if (status === 'pausado') catalog.removeProduct(id)
+    if (status === 'pausado') {
+      catalog.removeProduct(id)
+    } else if (status === 'activo') {
+      const restored = next.find((h) => h.id === id)
+      if (restored) catalog.addProduct(harvestToProduct(restored))
+    }
   }
 
   const edit = (id: string, changes: UpdateHarvestInput) => {
