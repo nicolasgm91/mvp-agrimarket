@@ -8,6 +8,7 @@ export function ProductCard({
   price,
   unitLabel = '',
   badge = null,
+  stock,
 }: ProductCardProps) {
   return (
     <article className="product-card">
@@ -18,6 +19,9 @@ export function ProductCard({
         <p className="product-card__price">
           {formatCOP(price)} {unitLabel}
         </p>
+        {typeof stock === 'number' ? (
+          <p className="product-card__stock">{stock} lb disponibles</p>
+        ) : null}
         {badge ? <span className="product-card__badge">{badge}</span> : null}
       </div>
     </article>

@@ -24,4 +24,22 @@ describe('ProductCard', () => {
     expect(screen.getByText('$1.900')).toBeInTheDocument()
     expect(screen.queryByText('Cosechado hoy')).not.toBeInTheDocument()
   })
+
+  it('muestra la disponibilidad en libras cuando llega el stock (H7)', () => {
+    render(
+      <ProductCard
+        name="Tomate chonto"
+        farm="Finca El Porvenir"
+        price={2400}
+        unitLabel="/ lb"
+        stock={250}
+      />,
+    )
+    expect(screen.getByText('250 lb disponibles')).toBeInTheDocument()
+  })
+
+  it('no muestra disponibilidad cuando no llega stock', () => {
+    render(<ProductCard name="Papa criolla" farm="Finca La Esperanza" price={1900} />)
+    expect(screen.queryByText(/lb disponibles/)).not.toBeInTheDocument()
+  })
 })

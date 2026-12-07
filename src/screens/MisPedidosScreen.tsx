@@ -11,7 +11,9 @@ export function MisPedidosScreen() {
     <div className="orders">
       <header className="orders__header">
         <h1 className="orders__title">Mis pedidos</h1>
-        <p className="orders__meta">{orders.length} pedidos en esta sesión</p>
+        <p className="orders__meta">
+          {orders.length === 1 ? '1 pedido' : `${orders.length} pedidos`} en esta sesión
+        </p>
       </header>
       {orders.length === 0 ? (
         <p className="orders__empty">

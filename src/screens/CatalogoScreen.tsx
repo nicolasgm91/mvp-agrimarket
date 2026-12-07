@@ -24,6 +24,7 @@ export function CatalogoScreen() {
   const products = byCategory(filter).filter((product) =>
     product.name.toLowerCase().includes(query.trim().toLowerCase()),
   )
+  const available = products.filter((product) => product.stock > 0).length
 
   function openDetail(productId: string) {
     navigate(`/producto/${productId}`)
@@ -35,7 +36,7 @@ export function CatalogoScreen() {
         <div>
           <h1 className="catalog__title">Catálogo de cosecha</h1>
           <p className="catalog__meta">
-            Actualizado hace 5 minutos · {products.length} productos disponibles
+            Actualizado hace 5 minutos · {available} productos disponibles
           </p>
         </div>
         <div className="catalog__actions">
@@ -74,7 +75,14 @@ export function CatalogoScreen() {
             aria-label={`Ver detalle de ${product.name}`}
             onClick={() => openDetail(product.id)}
           >
-            <ProductCard {...product} badge={product.badge ?? null} />
+            <ProductCard
+              name={product.name}
+              farm={product.farm}
+              price={product.price}
+              unitLabel="/ lb"
+              stock={product.stock}
+              badge={product.badge ?? null}
+            />
           </button>
         ))}
         {products.length === 0 ? (

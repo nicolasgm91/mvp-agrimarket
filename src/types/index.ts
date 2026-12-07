@@ -28,6 +28,7 @@ export interface ProductCardProps {
   price: number
   unitLabel?: string
   badge?: string | null
+  stock?: number
 }
 
 export interface StatCardProps {

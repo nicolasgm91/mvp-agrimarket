@@ -42,6 +42,13 @@
   color: var(--color-primary);
 }
 
+.product-card__stock {
+  margin: 0;
+  font-size: var(--text-caption);
+  line-height: var(--lh-caption);
+  color: var(--color-text-muted);
+}
+
 .product-card__badge {
   align-self: flex-start;
   padding: var(--space-1) var(--space-3);
