@@ -1,0 +1,108 @@
+.auth-screen__brand--light {
+  width: 520px;
+  background: var(--color-primary-faint);
+}
+
+.auth-screen__logo-mark--dark {
+  background: var(--color-primary-dark);
+  color: var(--color-surface);
+}
+
+.auth-screen__logo-name--dark {
+  color: var(--color-primary-dark);
+}
+
+.auth-screen__tagline--dark {
+  max-width: 100%;
+  font-size: var(--text-h1);
+  line-height: var(--lh-h1);
+  color: var(--color-primary-dark);
+}
+
+.auth-screen__brand-detail {
+  margin: 0;
+  max-width: 408px;
+  font-size: var(--text-body-lg);
+  line-height: var(--lh-body-lg);
+  color: var(--color-text-muted);
+}
+
+.register__card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 560px;
+}
+
+.register__roles {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.register__role {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  width: 272px;
+  padding: var(--space-4) var(--space-4);
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  font-family: var(--font-sans);
+  text-align: left;
+  cursor: pointer;
+}
+
+.register__role--selected {
+  background: var(--color-primary-faint);
+  border-color: var(--color-primary);
+}
+
+.register__role strong {
+  font-size: var(--text-body-strong);
+  line-height: var(--lh-body-strong);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.register__role span {
+  font-size: var(--text-caption);
+  line-height: var(--lh-caption);
+  color: var(--color-text-muted);
+}
+
+.register__row {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.register__row > * {
+  flex: 1;
+}
+
+.register__login {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  color: var(--color-text-muted);
+}
+
+.register__login a {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (max-width: 420px) {
+  .register__roles,
+  .register__row {
+    flex-direction: column;
+  }
+
+  .register__role,
+  .register__card {
+    width: 100%;
+  }
+}

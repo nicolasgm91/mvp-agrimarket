@@ -1,0 +1,144 @@
+.auth-screen {
+  display: flex;
+  min-height: 100vh;
+}
+
+.auth-screen__brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  width: 600px;
+  padding: var(--space-12);
+}
+
+.auth-screen__brand--dark {
+  background: var(--color-primary-dark);
+}
+
+.auth-screen__logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.auth-screen__logo-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  font-size: var(--text-h3);
+  font-weight: 700;
+}
+
+.auth-screen__logo-mark--light {
+  background: var(--color-surface);
+  color: var(--color-primary-dark);
+}
+
+.auth-screen__logo-name {
+  font-size: var(--text-subtitle);
+  line-height: var(--lh-subtitle);
+  font-weight: 600;
+  color: var(--color-surface);
+}
+
+.auth-screen__brand-spacer {
+  height: var(--space-12);
+  flex: 1;
+  max-height: 300px;
+}
+
+.auth-screen__tagline {
+  margin: 0;
+  max-width: 488px;
+  font-size: var(--text-display);
+  line-height: var(--lh-display);
+  font-weight: 600;
+  color: var(--color-surface);
+}
+
+.auth-screen__bullets {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.auth-screen__bullet {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--text-body-lg);
+  line-height: var(--lh-body-lg);
+  color: var(--color-primary-soft);
+}
+
+.auth-screen__dot {
+  width: var(--space-2);
+  height: var(--space-2);
+  background: var(--color-harvest);
+  border-radius: var(--radius-full);
+}
+
+.auth-screen__form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  padding: 0 var(--space-16);
+  background: var(--color-surface);
+}
+
+.auth-screen__card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 400px;
+}
+
+.auth-screen__title {
+  margin: 0;
+  font-size: var(--text-h1);
+  line-height: var(--lh-h1);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.auth-screen__subtitle {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  color: var(--color-text-muted);
+}
+
+.auth-screen__divider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--text-caption);
+  line-height: var(--lh-caption);
+}
+
+.auth-screen__divider::before,
+.auth-screen__divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--color-border);
+}
+
+.auth-screen__signup {
+  text-decoration: none;
+}
+
+.auth-screen__terms {
+  margin: 0;
+  font-size: var(--text-caption);
+  line-height: var(--lh-caption);
+  color: var(--color-text-muted);
+}
