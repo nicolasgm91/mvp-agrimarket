@@ -1,10 +1,13 @@
-import { NavLink, Outlet } from 'react-router-dom'
+import { Outlet, useLocation, useNavigate } from 'react-router-dom'
 import type { User } from '../types/user.contract'
 import { NAV_BY_ROLE } from '../types/navigation'
+import { NavItem } from './NavItem'
 import './AppShell.css'
 
 export function AppShell({ user }: { user: User }) {
   const entries = NAV_BY_ROLE[user.role]
+  const navigate = useNavigate()
+  const { pathname } = useLocation()
   return (
     <div className="app-shell">
       <aside className="app-shell__sidebar">
@@ -14,15 +17,12 @@ export function AppShell({ user }: { user: User }) {
         </div>
         <nav className="app-shell__nav" aria-label="Principal">
           {entries.map((entry) => (
-            <NavLink
+            <NavItem
               key={entry.path}
-              to={entry.path}
-              className={({ isActive }) =>
-                isActive ? 'nav-item nav-item--active' : 'nav-item'
-              }
-            >
-              {entry.label}
-            </NavLink>
+              label={entry.label}
+              active={pathname.startsWith(entry.path)}
+              onClick={() => navigate(entry.path)}
+            />
           ))}
         </nav>
         <div className="app-shell__user">
