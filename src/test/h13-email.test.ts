@@ -1,5 +1,4 @@
 import { describe, expect, it } from 'vitest'
-import { z } from 'zod'
 import { emailSchema, userSchema } from '../types/user.contract'
 
 describe('H13: el correo del contrato valida el formato', () => {
