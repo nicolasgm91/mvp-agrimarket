@@ -32,6 +32,25 @@ src/
 └── test/        # pruebas unitarias y de componentes
 ```
 
+## Documentación del proyecto
+
+La documentación complementaria se encuentra en el directorio `docs/`:
+
+| Documento | Descripción |
+|---|---|
+| [Manual de usuario](docs/manual-usuario.md) | Guía de uso para compradores y productores |
+| [Casos de prueba con resultados](docs/casos-de-prueba.md) | Pruebas funcionales ejecutadas en producción |
+| [Mapa de navegación](docs/mapa-navegacion.md) | Rutas de la aplicación por rol |
+| [User Flow](docs/user-flow.md) | Flujos del comprador y del productor |
+| [Customer Journey Map](docs/customer-journey-map.md) | Recorrido de la compradora con su respuesta implementada |
+
+## Enlaces del proyecto
+
+- Despliegue: https://mvp-agrimarket.vercel.app
+- Prototipo de Figma: https://www.figma.com/design/ib5IRmsQHIevXwS6xyXOZ7
+- Video explicativo: https://youtu.be/7f2zO1DOTsI
+- Tablero Kanban: https://trello.com/b/DAvfhHeT/mvp-agrimarket
+
 ## Scripts
 
 ```bash
